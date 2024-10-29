@@ -15,14 +15,14 @@
 
 ##
 
-### 팀 기록
+### 📋 팀 기록
 - [회의록](https://kyxxn.notion.site/eb52137ca8374353adbd7fb6926e99e8?pvs=4)
 - [데일리스크럼](https://kyxxn.notion.site/12d9adb3262680fdb342fe5e411b6391?pvs=4)
 - [우리의 기술고민](https://kyxxn.notion.site/12c9adb326268019917fdcff469f56d3?pvs=4)
 
 ##
 
-## iOS 기술적 고민
+## 👨🏻‍💻 iOS 기술적 고민
 - [UIKit vs SwiftUI](https://kyxxn.notion.site/UIKit-vs-SwiftUI-0f02997902884033853239f4d99faf45?pvs=4)
 - [UIAction vs addTarget](https://kyxxn.notion.site/UIAction-vs-addTarget-12c9adb32626801cbfebe78df9756b01?pvs=4)
 - [XCTest vs Swift Testing](https://kyxxn.notion.site/XCTest-vs-Swift-Testing-12d9adb32626804f82d7d3d1f8d63ea7?pvs=4)
