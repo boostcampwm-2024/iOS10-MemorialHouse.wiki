@@ -26,3 +26,8 @@
 - [UIKit vs SwiftUI](https://kyxxn.notion.site/UIKit-vs-SwiftUI-0f02997902884033853239f4d99faf45?pvs=4)
 - [UIAction vs addTarget](https://kyxxn.notion.site/UIAction-vs-addTarget-12c9adb32626801cbfebe78df9756b01?pvs=4)
 - [XCTest vs Swift Testing](https://kyxxn.notion.site/XCTest-vs-Swift-Testing-12d9adb32626804f82d7d3d1f8d63ea7?pvs=4)
+
+##
+
+### 발표 자료
+- [기획 공유](https://docs.google.com/presentation/d/1C177CWdh1tiFku-TWKSW0RV5NfFcSM6ZRv7wdMt_3nI/edit?usp=sharing)
