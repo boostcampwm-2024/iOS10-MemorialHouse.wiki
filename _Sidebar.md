@@ -30,4 +30,9 @@
 ##
 
 ### 📣 발표 자료
-- [기획 공유](https://docs.google.com/presentation/d/1C177CWdh1tiFku-TWKSW0RV5NfFcSM6ZRv7wdMt_3nI/edit?usp=sharing)
+- [1주차 발표 자료](https://docs.google.com/presentation/d/1C177CWdh1tiFku-TWKSW0RV5NfFcSM6ZRv7wdMt_3nI/edit?usp=sharing)
+- 2주차 발표 자료
+- 3주차 발표 자료
+- 4주차 발표 자료
+- 5주차 발표 자료
+- 6주차 발표 자료
