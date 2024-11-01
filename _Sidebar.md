@@ -29,5 +29,5 @@
 
 ##
 
-### 발표 자료
+### 📣 발표 자료
 - [기획 공유](https://docs.google.com/presentation/d/1C177CWdh1tiFku-TWKSW0RV5NfFcSM6ZRv7wdMt_3nI/edit?usp=sharing)
