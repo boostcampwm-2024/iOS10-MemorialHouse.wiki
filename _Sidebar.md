@@ -2,10 +2,10 @@
 
 ### 🧑‍🧑‍🧒‍🧒 팀 문화
 
-- [그라운드 룰](https://kyxxn.notion.site/e67fdb0e569a421bb0c6d17892dd91f6?pvs=4)
-- [Pull Request 규칙](https://kyxxn.notion.site/Pull-Request-12c9adb32626806cb8acc90221b67b9d?pvs=4)
-- [GitHub 컨벤션](https://www.notion.so/kyxxn/12c9adb3262680aa92abf0a80a55e071?pvs=4#06fed3cd53b648049ef4e0629ee828f1)
-- [코드 컨벤션](https://www.notion.so/kyxxn/12c9adb3262680aa92abf0a80a55e071?pvs=4#12c9adb32626805caea8e0e9e820a4e0)
+- [그라운드 룰](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [Pull Request 규칙](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/Pull-Request-%EA%B7%9C%EC%B9%99)
+- [GitHub 컨벤션](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80%EC%9D%98-%EC%BB%A8%EB%B2%A4%EC%85%98#1-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [코드 컨벤션](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80%EC%9D%98-%EC%BB%A8%EB%B2%A4%EC%85%98#3-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 📁 아카이브
 
