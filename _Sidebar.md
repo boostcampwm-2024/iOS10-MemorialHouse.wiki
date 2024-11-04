@@ -13,15 +13,6 @@
 - [Figma](https://www.figma.com/design/zgxogGGouOUsshAJkPeT86/%EA%B8%B0%EB%A1%9D%EC%86%8C---MemorialHouse?node-id=8-3&node-type=canvas&t=pMIDWyTbnEKhQNsH-0)
 - [Backlog](https://github.com/orgs/boostcampwm-2024/projects/137)
 
-### 📣 발표 자료
-
-- [1주차 발표 자료](https://docs.google.com/presentation/d/1C177CWdh1tiFku-TWKSW0RV5NfFcSM6ZRv7wdMt_3nI/edit?usp=sharing)
-- 2주차 발표 자료
-- 3주차 발표 자료
-- 4주차 발표 자료
-- 5주차 발표 자료
-- 6주차 발표 자료
-
 ### 👨🏻‍💻 iOS 기술적 고민
 
 - [UIKit vs SwiftUI](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#uikit-vs-swiftui)
