@@ -21,3 +21,17 @@
 
 
 ## 집주인들 🧑‍🧑‍🧒‍🧒
+
+|S016 김영현|S031 박효준|S039 안윤철|S057 임정현|
+|:-:|:-:|:-:|:-:|
+|<img src="https://avatars.githubusercontent.com/u/62226667?v=4" width=150>|<img src="https://avatars.githubusercontent.com/u/129862357?v=4" width=150>|<img src="https://avatars.githubusercontent.com/u/70050038?v=4" width=150>|<img src="https://avatars.githubusercontent.com/u/71179395?v=4" width=150>
+|[@k2645](https://github.com/k2645)|[@kyxxn](https://github.com/kyxxn)|[@yuncheol-AHN](https://github.com/yuncheol-ahn)|[@iceHood](https://github.com/icehood)|
+
+## 아키텍처 
+### MVVM + Modularization <br>
+> 모듈화를 통해 사용하지 않는 모듈을 빌드하지 않는 등의 빌드에 대한 비용 감소 <br>
+> 모듈별로 코드를 작성하고 모듈별로 테스트를 하기에 테스트하기 용이
+<img width="809" alt="image" src="https://github.com/user-attachments/assets/e497c9f8-2084-4f67-99e3-7f9d754fd5a2">
+
+
+## 기술스택
