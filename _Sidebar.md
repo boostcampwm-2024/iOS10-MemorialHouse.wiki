@@ -9,9 +9,9 @@
 
 ### 📁 아카이브
 
-- [백로그]()
 - [기획](https://kyxxn.notion.site/12c9adb32626806bb0b8e99db4f1c150?pvs=4)
-- [디자인](https://www.figma.com/design/zgxogGGouOUsshAJkPeT86/MemorialHouse?node-id=0-1&node-type=canvas&t=GMmi8XsmICJHevUf-0)
+- [Figma](https://www.figma.com/design/zgxogGGouOUsshAJkPeT86/MemorialHouse?node-id=0-1&node-type=canvas&t=GMmi8XsmICJHevUf-0)
+- [Backlog](https://github.com/orgs/boostcampwm-2024/projects/137)
 
 ### 📣 발표 자료
 
