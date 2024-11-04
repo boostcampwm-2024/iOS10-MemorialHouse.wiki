@@ -17,7 +17,7 @@
 
 - [UIKit vs SwiftUI](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UIKit-vs-SwiftUI)
 - [UIAction vs addTarget](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#uiaction-vs-addtarget)
-- [UseCase 프로토콜 네이밍](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#usecase-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-%EB%84%A4%EC%9D%B4%EB%B0%8D)
+- [UseCase 프로토콜 네이밍](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UseCase-프로토콜-네이밍)
 - [XCTest vs Swift Testing](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#xctest-vs-swift-testing)
 - [서버리스 프로젝트, 이대로 괜찮은가 ?](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#%EC%84%9C%EB%B2%84%EB%A6%AC%EC%8A%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8,-%EC%9D%B4%EB%8C%80%EB%A1%9C-%EA%B4%9C%EC%B0%AE%EC%9D%80%EA%B0%80-?)
 - [Naver Cloud Platform: Object Storage 도입](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#naver-cloud-platform-object-storage-%EB%8F%84%EC%9E%85)
