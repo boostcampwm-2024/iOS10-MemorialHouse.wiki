@@ -15,7 +15,7 @@
 
 ### 👨🏻‍💻 iOS 기술적 고민
 
-- [UIKit vs SwiftUI](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#uikit-vs-swiftui)
+- [UIKit vs SwiftUI](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UIKit-vs-SwiftUI)
 - [UIAction vs addTarget](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#uiaction-vs-addtarget)
 - [UseCase 프로토콜 네이밍](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#usecase-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-%EB%84%A4%EC%9D%B4%EB%B0%8D)
 - [XCTest vs Swift Testing](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4#xctest-vs-swift-testing)
