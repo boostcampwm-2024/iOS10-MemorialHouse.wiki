@@ -22,3 +22,7 @@
 - [서버리스 프로젝트, 이대로 괜찮은가 ?](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/서버리스-프로젝트,-이대로-괜찮은가-%3F)
 - [Naver Cloud Platform: Object Storage 도입](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/Naver-Cloud-Platform:-Object-Storage-도입)
 - [기록소 아키텍처 논의](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/기록소-아키텍처-논의)
+
+### 🎁 배포
+
+- [1차 배포](https://appbox.me/9x0w2puc)
