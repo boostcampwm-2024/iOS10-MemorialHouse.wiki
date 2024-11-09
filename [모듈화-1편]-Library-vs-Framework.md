@@ -1,10 +1,12 @@
 반갑습니다 ! Memorial House의 집주인 효준 & 영현 입니다.
 
-본 편에서는 우리 팀이 모듈화를 적용하기 위해 공부했던 과정을 담아볼 건데요,
+본 시리즈에서는 우리 팀이 모듈화를 적용하기 위해 공부했던 과정 중 을 담아볼 건데요,
+
+이번 편에서는 Library vs Framework을 알아보겠습니다 !
+
+<br>
 
 총 3편의 시리즈로 구성되어 있습니다..!
-
- 
 
 그럼 레쯔고 〰️ 
 
@@ -71,6 +73,8 @@
 
 https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPFrameworks/Frameworks.html#//apple_ref/doc/uid/10000183i
 
+
 https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/DynamicLibraries/100-Articles/OverviewOfDynamicLibraries.html#//apple_ref/doc/uid/TP40001873-SW1
+
 
 https://swiftbyshanks.medium.com/framework-vs-library-in-ios-834b3fd99beb
