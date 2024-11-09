@@ -2,7 +2,7 @@
 
 - 모듈화를 하면서 Library & Framework, Static & Dynamic에 대해 혼동이 왔음
 - 용어에 대한 개념 차이
-    - [이전 포스팅 보러가기: `Library` vs `Framework`](https://www.notion.so/1-Library-vs-Framework-1339adb3262680d19489c8ee45e49535?pvs=21)
+    - [이전 포스팅 보러가기: `Library` vs `Framework`](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%5B%EB%AA%A8%EB%93%88%ED%99%94-1%ED%8E%B8%5D-Library-vs-Framework)
     - **Dynamic Library(Framework)** vs **Static Library(Framework)**
 - Target - General - Frameworks, Libraries, and Embedded Content에서의 Embed 역할이 무엇인가 ?
 - **Dynamic Library**는 도대체 언제 쓰이는 걸까 ?
