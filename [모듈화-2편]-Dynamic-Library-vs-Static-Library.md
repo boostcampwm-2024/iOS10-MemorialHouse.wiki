@@ -1,3 +1,13 @@
+반갑습니다 ! Memorial House의 집주인 효준 & 영현 입니다.
+
+지난 편에서 Library와 Framework의 차이를 보았고,
+
+본 편에서는 `Dynamic Library vs Static Library`에 대해 알아보겠습니다 !!
+
+총 3편의 시리즈로 구성되어 있습니다..!
+
+그럼 레쯔고 〰️
+
 # 문제 상황
 
 - 모듈화를 하면서 Library & Framework, Static & Dynamic에 대해 혼동이 왔음
