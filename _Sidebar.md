@@ -16,7 +16,7 @@
 ### 👨🏻‍💻 iOS 기술적 고민
 
 - [기술적 의사결정 모음집](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4)
-- [기술 공유 모음집]()
+- [기술 공유 모음집](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 
 ##
 
