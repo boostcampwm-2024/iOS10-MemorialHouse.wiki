@@ -27,5 +27,5 @@
 
 ## 🎁 배포
 
-- [1차 배포(11/07)](https://appbox.me/9x0w2puc)
-- [2차 배포(11/14)](https://appbox.me/42pgel8g)
+- [1차 디버깅 배포(11/07)](https://appbox.me/9x0w2puc)
+- [2차 디버깅 배포(11/14)](https://appbox.me/42pgel8g)
