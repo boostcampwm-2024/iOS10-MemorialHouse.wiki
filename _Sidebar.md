@@ -23,6 +23,7 @@
 - [UIKit vs SwiftUI](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UIKit-vs-SwiftUI)
 - [XCTest vs Swift Testing](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/XCTest-vs-Swift-Testing)
 - [기록소 아키텍처 논의](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/기록소-아키텍처-논의)
+- [Page 모델 타입 결정](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%5B%EA%B8%B0%EC%88%A0%EB%85%BC%EC%9D%98%5D-Page-%EB%AA%A8%EB%8D%B8-%ED%83%80%EC%9E%85-%EA%B2%B0%EC%A0%95)
 - [로컬 DB 비교 분석 및 결정](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%5B%EA%B8%B0%EC%88%A0%EB%85%BC%EC%9D%98%5D-%EB%A1%9C%EC%BB%AC-DB-%EB%B9%84%EA%B5%90-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EA%B2%B0%EC%A0%95)
 
 ## 🎁 배포
