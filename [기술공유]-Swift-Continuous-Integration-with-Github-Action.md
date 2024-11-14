@@ -40,8 +40,7 @@ github action에서 Build, Unit tests, Integration tests의 과정을 **workflow
 
     
 
-Components에 대한 자세한 내용은
-https://docs.github.com/en/actions/about-github-actions/understanding-github-actions#the-components-of-github-actions
+Components에 대한 자세한 내용은 [링크 바로가기](https://docs.github.com/en/actions/about-github-actions/understanding-github-actions#the-components-of-github-actions)
 
 ### 동작방식과 Basic Components을 바탕으로 CI 적용 과정
 
