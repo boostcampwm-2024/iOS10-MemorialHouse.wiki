@@ -26,3 +26,4 @@
 ### 🎁 배포
 
 - [1차 배포](https://appbox.me/9x0w2puc)
+- [2차 배포](https://appbox.me/42pgel8g)
