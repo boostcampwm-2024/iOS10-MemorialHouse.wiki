@@ -16,6 +16,9 @@
 ### 👨🏻‍💻 iOS 기술적 고민
 
 - [🗂️ 기술적 의사소통 논의 모음집](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EB%85%BC%EC%9D%98%EB%93%A4)
+
+##
+
 - [UIKit vs SwiftUI](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UIKit-vs-SwiftUI)
 - [UIAction vs addTarget](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UIAction-vs-addTarget)
 - [UseCase 프로토콜 네이밍](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UseCase-프로토콜-네이밍)
