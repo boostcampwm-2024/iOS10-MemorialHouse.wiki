@@ -18,7 +18,7 @@
 - [기술적 의사결정 모음집](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 - [기술 공유 모음집](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 
-  #### ‼️ 주요 기술 스택 결정과정
+  ### ‼️ 주요 기술 스택 결정과정
 
   - [UIKit vs SwiftUI](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/UIKit-vs-SwiftUI)
   - [XCTest vs Swift Testing](https://github.com/boostcampwm-2024/iOS10-MemorialHouse/wiki/XCTest-vs-Swift-Testing)
